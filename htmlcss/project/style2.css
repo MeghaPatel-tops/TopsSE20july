@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.main {
+    min-height: 600px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+        url("images/header_1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 100px 50px;
+}
+
+nav {
+    display: flex;
+    color: gray;
+    background-color: white;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+    gap: 10px;
+    font-weight: 700;
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    
+}
+
+nav #menu-toggle {
+    display: none;
+}
+
+.logo-div {
+    flex: 1;
+}
+
+.logo-div h2 {
+    width: 100px;
+    background-color: rgb(70, 68, 68);
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    border-bottom-right-radius: 0;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.navbar {
+    flex: 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav li {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+nav li:hover {
+    color: black;
+}
+
+nav .nav-icon {
+    margin-left: auto;
+    display: flex;
+    gap: 14px;
+}
+
+.nav-icon a:hover {
+    color: black;
+}
+
+.hero-text p {
+    color: white;
+}
+
+.hero-text h1 {
+    color: white;
+    font-size: 2.5em;
+    font-weight: 800;
+}
+
+.bottom-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.bottom-text button {
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 5px 40px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.bottom-text button:hover {
+    background-color: white;
+    color: black;
+}
+
+.about {
+    padding: 100px;
+}
+
+.subhead {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.subpara {
+    text-align: center;
+    font-size: 1em;
+    color: rgb(89, 88, 88);
+}
+
+.about-row {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.about-col {
+    box-shadow: 2px 2px 3px gray;
+    padding: 10px;
+}
+
+.about-col img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-col h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+.about-col p {
+    text-align: left;
+    color: gray;
+}
