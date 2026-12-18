@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    
+    text-decoration: none;
+}
+body{
+    display: grid;
+    background-color: rgb(24, 24, 46);
+    grid-template-areas: 'aside nav nav nav nav'
+                         'aside section section section section'
+        ;
+}
+nav{
+    grid-area: nav;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+aside{
+    background-color: #1F2937;
+    /* height: 500px; */
+    grid-area: aside;
+    padding: 50px 10px;
+    text-align: center;
+    position: fixed;
+      height: 100vh;
+}
+aside h2 a{
+    color:rgb(121, 62, 203);
+    font-weight: bolder;
+  
+}
+section{
+    grid-area: section;
+   
+    height: auto;
+    padding: 50px;
+}
+.container{
+    padding: 20px;
+    border-radius: 20px;
+}
+.btn{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.btn-light{
+    background-color: white;
+    color: rgb(121, 62, 203);
+    font-weight: bolder;
+}
+.btn-purple{
+    background:linear-gradient(-45deg,rgb(67, 65, 128),rgb(105, 85, 132),pink);
+}
+aside ul{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+aside ul li{
+    padding: 15px 20px;
+    text-align: left;
+    box-shadow: 5px 5px 3px 5px rgb(67, 65, 128);
+    border-radius: 10px;
+    list-style: none;
+    transition: transform 0.5s ease;
+}
+aside ul li:hover{
+    background-color: white;
+    text-shadow: 2px 2px 3px black;
+    transform: translatex(5px);
+}
+.purple-hero{
+    background:linear-gradient(15deg,rgb(74, 72, 139),rgb(132, 72, 210),rgb(162, 46, 175));
+   box-shadow: 0 0 25px rgba(115, 115, 214, 0.8);
+    transition: transform 0.5s ease;
+    padding: 40px 30px;
+    
+}
+.purple-hero:hover{
+   box-shadow: 3px 3px 25px rgba(115, 115, 214, 0.8);
+    transform: translateY(-5px);
+}
+.analytics{
+    background-color: #151D2B;
+    margin-top: 20px;
+    border: 1px solid gray;
+    outline: 10px solid  #151D2B;
+    
+}
+.analytics:hover{
+    box-shadow: 0px 0px 25px  rgba(115, 115, 214, 0.8);
+     transform: translateY(-5px);
+     outline: none;
+
+}
+.analytics h3{
+    padding-bottom: 20px;
+}
+.analytics .row{
+   display: grid;
+   grid-template-columns:  1fr 1fr;
+   row-gap: 50px;
+   column-gap: 30px;
+  
+}
+.analytics .row .col{
+    border: 1px solid gray;
+    padding: 20px;
+    border-radius: 20px;
+     box-shadow: 0 0 25px rgba(12, 12, 52, 0.8);
+       transition: transform 0.5s ease;
+}
+.analytics .row .col:hover{
+    box-shadow: 0 0 25px rgba(115, 115, 214, 0.8);
+    transform: translateY(-5px);
+}
+.analytics .row .col span{
+    font-size: 2em;
+}

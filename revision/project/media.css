@@ -1,0 +1,11 @@
+@media screen and (max-width:768px) {
+    body{
+          grid-template-areas: 'aside '
+                        'nav'
+                         'section'
+        ;
+    }
+    nav{
+        flex-direction: column;
+    }
+}
